@@ -1,0 +1,9 @@
+{
+  "name": "new-meridian",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A complete fictional American city as 3D models",
+  "scripts": {
+    "start": "python3 -m http.server 8080"
+  }
+}
